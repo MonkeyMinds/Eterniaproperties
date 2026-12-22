@@ -5,7 +5,7 @@
 (function () {
   "use strict";
 
-  var PHONE = "9989759596";
+  var PHONE = "9000000000";
   var EMAIL = "Eterniaproperty@gmail.com";
   var PER_PAGE = 6;
 
